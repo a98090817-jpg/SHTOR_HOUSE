@@ -47,11 +47,12 @@ if not SECRET_KEY:
         )
     SECRET_KEY = 'django-insecure-local-development-key-do-not-use-in-production'
 
-ALLOWED_HOSTS = env_list(
-    'DJANGO_ALLOWED_HOSTS',
-    ('.onrender.com') if DEBUG else (),
-)
+# ALLOWED_HOSTS = env_list(
+#     'DJANGO_ALLOWED_HOSTS',
+#     ('.onrender.com') if DEBUG else (),
+# )
 
+ALLOWED_HOSTS = "*"
 
 if not DEBUG and not ALLOWED_HOSTS:
     raise ImproperlyConfigured(
