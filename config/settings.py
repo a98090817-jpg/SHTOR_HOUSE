@@ -51,6 +51,8 @@ ALLOWED_HOSTS = env_list(
     'DJANGO_ALLOWED_HOSTS',
     ('.onrender.com') if DEBUG else (),
 )
+
+
 if not DEBUG and not ALLOWED_HOSTS:
     raise ImproperlyConfigured(
         'Set DJANGO_ALLOWED_HOSTS to the site domain when DJANGO_DEBUG is disabled.'
