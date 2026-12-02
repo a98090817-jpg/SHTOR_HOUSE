@@ -52,7 +52,7 @@ if not SECRET_KEY:
 #     ('.onrender.com') if DEBUG else (),
 # )
 
-ALLOWED_HOSTS = "*"
+ALLOWED_HOSTS = ["*"]
 
 if not DEBUG and not ALLOWED_HOSTS:
     raise ImproperlyConfigured(
